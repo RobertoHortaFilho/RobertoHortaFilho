@@ -1,54 +1,39 @@
-###### Sobre
-Oii!!! eu sou o roberto. 😀
+# Olá, eu sou o Roberto Horta 👋
 
-- 🌠 Atualmente me especializando em next.js.
-- 👨‍💻 Desenvolvedor FullStack web, e Mobile.
-- 🎮 Apaixonado por jogos e suas possibilidades infinitas.
-- 📖 Gosto de ler livros mais técnicos e de psicologia.
-- 🎭 Entusiasta de arte, gosto de fazer muita bagunça e criar coisas novas.
-- 👒 Nas horas vagas tento colocar em dia os animes.
-- 🌎 [Linkedin](https://www.linkedin.com/in/robertohortafilho/) para me conhecer melhor.
-- 📚 Finalizado curso pela [Trybe](https://www.betrybe.com) (Escola de tecnologia).
+Desenvolvedor full stack, com foco em aplicações web com **TypeScript**, **Next.js** e **React**.
 
-###### Meu cantinho 📦
+**Estou buscando uma oportunidade em desenvolvimento de sistemas.** Desenvolvo com **agentes de IA** no **Cursor**, organizando o trabalho em specs e tasks.
 
-É aqui que eu guardo um pouco das minhas criações e ideias mirabolantes, desde quando me conheço por gente sou apaixonado por video games e nao demorou muito para querer fazer os jogos e aplicativos em vez de apenas usá-los, e isso tudo me trouxe até aqui, longos anos de acertos e erros. Eu amo criar coisas novas para facilitar minha vida e a das pessoas ao meu redor aprender um pouquinho de cada coisa é essencial pra mim.
-###### Frase de um jogo que levo pra vida: "Se nao é impossivel, vai lá e faz"
+## 🚀 Destaque: SaaS Lounge Manager
 
-###### Algumas historias sobre meus projetos 📚
-  - [Jornada Tryber](https://github.com/RobertoHortaFilho/EBYTRGame)
-<br>Essa é uma pequena homenagem em forma de aprendizado tanto comigo quanto para a escola que me ajudou muito na minha carreira, se tiverm interesse da uma conferida que o joguinho está ficando bacana!
-  - [Pong Game](https://github.com/RobertoHortaFilho/pongGame).
-<br>Criei da Forma mais simplificada que consegui uma versão dos antigos jogos de Dos e até fliperamas famosos ja ganharam uma versão, o famosos Pong ou ping pong, aprendi bastante fazendo esse projeto como controlar renderização na tela mais de 1 jogador entre outros, e me diverti bastante tambem
-  - [Dst Mod Hanako](https://github.com/RobertoHortaFilho/Jibaku-Shounen-Hanako-kun-Hanako).
-<br>Quando fui jogar um jogo com meus amigos senti falta de um personagem que eu iria gostar, e porque nao eu mesmo faze-lo né hahahha, a parte grafica do mod nao ficou pronta mas consegui me diverti bastante fazendo e jogando depois.
+Sistema para quem gerencia uma rede de salas VIP: a recepção registra os acessos e as reservas dos clientes, e o gerente acompanha a ocupação, os totais do dia e o histórico de cada sala.
 
-###### Alguns dados 🎲 
-<div align="center">
-  <a href="https://github.com/robertoHortaFilho">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=robertoHortaFilho&show_icons=true&theme=blueberry&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=robertoHortaFilho&layout=compact&langs_count=7&theme=blueberry"/>
-</div>
+Principais recursos:
+- **Login por papel**: operador (recepção de uma sala) e gerente (visão de todas as salas)
+- **Registro de acessos** com diferentes métodos de entrada, acompanhantes e dados do voo, incluindo leitura do cartão de embarque
+- **Controle de permanência**, com alerta quando o acesso passa de 3 horas, e edição ou cancelamento do registro
+- **Reservas** com status Aguardando, Confirmado e Cancelado
+- **Consultas** ao histórico com filtros por data, sala, nome, voo e método, e exportação em CSV
+- **Home do gerente** com totais do dia por sala, métodos de acesso habilitados e capacidade máxima
+- **Dashboard do gerente** com ocupação, check-ins, check-outs, mix de acessos e voos mais frequentes
 
-###### Linguagens 👅 
-  <div style="display: inline_block"><br>
-  <img align="center" alt="JS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="TS" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />        
-  <img align="center" alt="HTML" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="40" width="50"  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="React" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Redux" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" />
-  <img align="center" alt="Python" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="MongoDB" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
-  <img align="center" alt="NodeJs" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img align="center" alt="MYSQL" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />
-  <img align="center" alt="NPM" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" />
-  <img align="center" alt="DOCKER" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" />
-  <img align="center" alt="GIT" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain-wordmark.svg" />
-    
-  <a href="https://www.linkedin.com/in/robertohortafilho/">
-    <img align="right" alt="pic" height="60" style="border-radius:200em;margin-right:20px;" 
-    src="https://github.com/RobertoHortaFilho/RobertoHortaFilho/blob/main/perfil-picture.png">
-  <a/>
-</div>
+Feito com Next.js (App Router), React, TypeScript, Tailwind CSS, Drizzle ORM e PostgreSQL (Neon), com deploy na Vercel.
 
+🔗 Repositório (com prints e instruções para rodar localmente): [github.com/RobertoHortaFilho/cursor-poc-lounge](https://github.com/RobertoHortaFilho/cursor-poc-lounge)
+
+## 🧰 Stack
+
+- **Linguagens:** TypeScript, JavaScript
+- **Front-end:** React, Next.js (App Router), Tailwind CSS
+- **Back-end:** Node.js, Route Handlers e APIs do Next.js
+- **Banco de dados:** PostgreSQL (Neon) com Drizzle ORM, MongoDB
+- **Mobile:** React Native com Expo
+- **Deploy e ferramentas:** Vercel, Git, GitHub, Cursor
+
+## 🎮 Interesses
+
+Gosto de criar jogos e uso ferramentas como o Godot.
+
+## 📫 Contato
+
+- LinkedIn: [linkedin.com/in/robertohortafilho](https://www.linkedin.com/in/robertohortafilho/)
